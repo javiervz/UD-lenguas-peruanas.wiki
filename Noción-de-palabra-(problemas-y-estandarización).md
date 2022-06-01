@@ -3,7 +3,7 @@
 2. Los clíticos se consideran palabras en UD
 3. Subtipos de dependencias: nsubj:bound (Juan él corrió) y nsubj:free en Kakataibo
 
-## Lengua X
+## Lengua Shiwilu
 1. Clases léxicas
     * xxx
 2. Tipos de dependencias
