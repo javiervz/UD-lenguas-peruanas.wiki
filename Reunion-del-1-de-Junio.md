@@ -6,7 +6,7 @@ Taller (versión inicial) de **anotación en formato conllu**
     * uso básico
     * descargar/cargar datos
 4. Decisión importante: ¿Qué vamos a considerar **palabra**? La unidad participante de una **relación de dependencia!**
-4. Significado de las **columnas en conllu:**
+5. Significado de las **columnas en conllu:**
 
 `#soy un comentario`
 | **columna**  | descripción  | 
@@ -22,4 +22,14 @@ Taller (versión inicial) de **anotación en formato conllu**
 | **9**  | head: tipo de dependencia  | 
 | **10**  | comentario  | 
 
-5. xxx
+6. Cosas básicas de _Python_
+    * Lectura de archivos conllu
+    * Visualización en formato _Python_
+
+7. Protocolo de anotación
+    * Carpeta personal en drive/carpeta por lengua
+    * una oración por archivo
+    * identificador mediante #
+    * decidir cuáles son las palabras
+    * identificar los POS
+    * identificar el head
