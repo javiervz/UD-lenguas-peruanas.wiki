@@ -4,9 +4,10 @@
 3. Subtipos de dependencias: nsubj:bound (Juan él corrió) y nsubj:free en Kakataibo
 
 ## Lengua X
-1. xxx
+1. Clases léxicas
     * xxx
-2. xxx
+2. Tipos de dependencias
+3. Criterios ...
 
 
 ## Lengua Y
