@@ -29,11 +29,11 @@ Clasificación de las dependencias que nos pueden servir:
     * **advcl** — adverbial clause modifier <-- ¿aquí **advcl:tmod**?
   * Modifier words
     * **advmod** — adverbial modifier (of predicate or modifier) <-- ¿aquí ideófonos con valor adverbial?
-      * **advmod:neg** — negative particles (ojo que partículas son PART, no ADV)
+      * **advmod:neg** — ¿negative particles? (ver abajo) (ojo que partículas son PART, no ADV)
       * ¿**advmod:lmod**, **advmod:tmod**?
     * **discourse** — interjections/fillers/non-adverbial discourse markers, ¿ideófonos?
   * Function words
-    * **aux** — auxiliary
+    * **aux** — auxiliary (¿qué tal **aux:neg** for negative particles? ver arriba)
     * **cop** — copula (cópulas verbales son AUX, no VERB)
     * **mark** — marker (that the clause is subordinate) <-- ¿separaremos el sufijo subordinador de la palabra?
 * Nominal dependents
