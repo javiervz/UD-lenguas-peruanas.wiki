@@ -50,7 +50,7 @@ Clasificación de las dependencias que nos pueden servir:
   * Function words
     * **det** — determiner (¿incluimos enclíticos demostrativos aquí?)
     * **clf** — classifier (no sé si usemos esta dependencia; los clasificadores arawak no creo que cuenten como palabras)
-    * **case** — case marking (including adpositions and clitic case markers)
+    * **case** — case marking (including adpositions and clitic case markers) <-- No creo que haya que partir los sustantivos N+posp en arawak
 
 * Coordination
     * **conj** — conjunct (only the first one is the head)
@@ -69,6 +69,6 @@ Clasificación de las dependencias que nos pueden servir:
 * Special
     * **orphan** — orphan (si hubiese elisión del verbo)
 
-Other
+* Other
     * **punct** — punctuation
     * **root** — root (solo para el root de toda la oración)
