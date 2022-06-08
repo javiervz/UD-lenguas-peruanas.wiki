@@ -29,7 +29,7 @@ Clasificación de las dependencias que nos pueden servir:
     * **advcl** — adverbial clause modifier <-- ¿aquí **advcl:tmod**?
   * Modifier words
     * **advmod** — adverbial modifier (of predicate or modifier) <-- ¿aquí ideófonos con valor adverbial?
-      * **advmod:neg** — negative particles
+      * **advmod:neg** — negative particles (ojo que partículas son PART, no ADV)
       * ¿**advmod:lmod**, **advmod:tmod**?
     * **discourse** — interjections/fillers/non-adverbial discourse markers, ¿ideófonos?
   * Function words
