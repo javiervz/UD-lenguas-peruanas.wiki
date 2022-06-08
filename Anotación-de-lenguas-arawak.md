@@ -64,7 +64,7 @@ Clasificación de las dependencias que nos pueden servir:
       * **compund:svc** — **serial verb constructions**
 
 * Loose
-    ***parataxis** — sentences with ";", paired clauses with non-conjunction connective ("X so Y"), etc., reported speech
+    * **parataxis** — sentences with ";", paired clauses with non-conjunction connective ("X so Y"), etc., reported speech
 
 * Special
     * **orphan** — orphan (si hubiese elisión del verbo)
