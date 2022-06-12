@@ -13,7 +13,7 @@ Clasificación de las dependencias que nos pueden servir:
     * **nsubj** — nominal subject
     * **obj** 	— object (directo o primario)
     * **iobj** 	— indirect object (incluye **objetos aplicativos**)
-  * Clauses <-- Discutamos esto en caso de que encontremos **headless relative clauses**
+  * Clauses <-- Esto incluye **headless relative clauses**
     * **csubj** — clausal subject
     * **ccomp** — clausal complement (including reported speech)
     * **xcomp** — open clausal complement (sin sujeto; NO incluye casos de pro-drop)
