@@ -15,7 +15,7 @@ Clasificación de las dependencias que nos pueden servir:
     * **iobj** 	— indirect object (incluye **objetos aplicativos**)
   * Clauses <-- Discutamos esto en caso de que encontremos **headless relative clauses**
     * **csubj** — clausal subject
-    * **ccomp** — clausal complement
+    * **ccomp** — clausal complement (including reported speech)
     * **xcomp** — open clausal complement (sin sujeto; NO incluye casos de pro-drop)
 
 * Non-core dependents
@@ -60,7 +60,7 @@ Clasificación de las dependencias que nos pueden servir:
       * **compund:svc** — **serial verb constructions**
 
 * Loose
-    * **parataxis** — sentences with ";", paired clauses with non-conjunction connective (like "X so Y"), etc., reported speech
+    * **parataxis** — sentences with ";", paired clauses with non-conjunction connective (like "X so Y"), etc.
 
 * Special
     * **orphan** — orphan (solo si hubiese elisión del verbo)
