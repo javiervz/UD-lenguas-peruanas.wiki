@@ -16,7 +16,7 @@ Clasificación de las dependencias que nos pueden servir:
   * Clauses <-- Esto incluye **headless relative clauses**
     * **csubj** — clausal subject
     * **ccomp** — clausal complement (including reported speech)
-    * **xcomp** — open clausal complement (sin sujeto; NO incluye casos de pro-drop), también secondary predicates (p. ej. she declared the cake _beautifu_)
+    * **xcomp** — open clausal complement (sin sujeto; NO incluye casos de pro-drop), también secondary predicates (p. ej. she declared the cake _beautiful_)
 
 * Non-core dependents
   * Nominals
