@@ -16,7 +16,7 @@ Clasificación de las dependencias que nos pueden servir:
   * Clauses <-- Esto incluye **headless relative clauses**
     * **csubj** — clausal subject
     * **ccomp** — clausal complement (including reported speech)
-    * **xcomp** — open clausal complement (sin sujeto; NO incluye casos de pro-drop)
+    * **xcomp** — open clausal complement (sin sujeto; NO incluye casos de pro-drop), también secondary predicates (p. ej. she declared the cake _beautifu_)
 
 * Non-core dependents
   * Nominals
@@ -24,7 +24,7 @@ Clasificación de las dependencias que nos pueden servir:
     * **vocative** — vocative
     * **dislocated** — dislocated element (p. ej., tópicos y focos dislocados a la izquierda o a la derecha del enunciado)
   * Clauses
-    * **advcl** — adverbial clause modifier
+    * **advcl** — adverbial clause modifier, también depictive adjectives (p. ej., she entered the room _sad_)
   * Modifier words
     * **advmod** — adverbial modifier (of predicate or modifier), aquí ideófonos con valor adverbial
     * **discourse** — interjections/fillers/non-adverbial discourse markers
